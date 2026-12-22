@@ -25,8 +25,8 @@ npm run dev
 Then open http://localhost:3000
 
 ## Screenshots
-Add your screenshots below, one line per image:
+
 
 ![Home page (light mode)](screenshots/light.png)
 ![Home page (dark mode)](screenshots/dark.png)
-![About page (about)](screenshots/about.png)              
+![About page](screenshots/about.png)              

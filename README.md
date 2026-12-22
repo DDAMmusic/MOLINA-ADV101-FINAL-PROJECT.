@@ -29,4 +29,4 @@ Add your screenshots below, one line per image:
 
 ![Home page (light mode)](screenshots/light.png)
 ![Home page (dark mode)](screenshots/dark.png)
-![Home page (about)](screenshots/dark.png)              
+![About page (about)](screenshots/about.png)              
